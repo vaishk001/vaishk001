@@ -28,11 +28,25 @@
 
 > A question, a problem, an idea — that's usually where my projects begin.
 
-Hi, I'm **Vaishnavi Kumavat**, a B.Tech Computer Science and Design student at MET Bhujbal Knowledge City, Nashik (2023–2027).
+<img align="right" src="./assets/explorer-student-avatar.jpg" width="242" alt="Illustrated student avatar — Vaishnavi's masked developer character studying with a laptop and notebook"/>
 
-I started with web development and discovered how much I enjoy turning an idea into something people can actually use. Along the way, working on internships and leading development tasks taught me that building software is just as much about understanding people as it is about writing code.
+### Meet the curious developer
 
-Now I'm bringing that curiosity into **AI, machine learning, data science and Generative AI** — one experiment and one project at a time.
+**📚 The student**
+
+Hi, I'm **Vaishnavi Kumavat** — a final-year **B.Tech Computer Science and Design** student at MET Bhujbal Knowledge City, Nashik (2023–2027).
+
+**💻 The builder**
+
+My story started with web development: turning ideas into applications, debugging the unexpected, and learning by building. Internships and team leadership taught me that great software starts with understanding the people who use it.
+
+**🧪 The explorer**
+
+Now I'm taking that curiosity into **AI, machine learning, data science and Generative AI**. I'm learning how to move beyond simply building interfaces to creating applications that can make sense of data and help solve real problems.
+
+*Still learning. Still building. Always curious.*
+
+<br clear="all"/>
 
 <details>
 <summary><b>Beyond my code editor — a little more about my journey</b></summary>
@@ -43,7 +57,6 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 - I enjoy researching technologies, figuring out how things work and turning what I learn into practical applications.
 
 </details>
-
 
 ## The AI Lab
 

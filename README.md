@@ -86,13 +86,14 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 
 <p align="center">
   <a href="https://nebula-portal-two.vercel.app">Nebula live demo</a> &nbsp;·&nbsp;
-  <a href="https://buddy-up-psi.vercel.app">BuddyUp live demo</a>
+  <a href="https://buddy-up-psi.vercel.app">BuddyUp live demo</a> &nbsp;·&nbsp;
+  <a href="https://focusforge-ff.netlify.app/">FocusForge live demo</a>
 </p>
 
 <details>
 <summary>🧩 More projects and experiments</summary>
 
-- **[ShopVerse](https://github.com/vaishk001/shopVerse)** — React e-commerce prototype with product filters, cart, wishlist, demo checkout and admin views.
+- **[ShopVerse](https://github.com/vaishk001/shopVerse)** · [Live demo](https://shopverse-xocc.netlify.app/) — React e-commerce prototype with product filters, cart, wishlist, demo checkout and admin views.
 - **[JobFind](https://github.com/vaishk001/Job_Find)** — a PHP and MySQL job portal with candidate applications and administration.
 - **[Portfolio](https://github.com/vaishk001/Portfolio_vk)** — my developer website built with React, TypeScript, Framer Motion and Supabase.
 

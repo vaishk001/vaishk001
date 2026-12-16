@@ -14,14 +14,6 @@
   <a href="https://github.com/vaishk001?tab=repositories"><img src="./assets/explorer-nav-repositories.svg" width="225" alt="Explore repos"/></a>
 </p>
 
-<p align="center">
-  <a href="#the-origin-story">Origin story</a> &nbsp;•&nbsp;
-  <a href="#the-ai-lab">AI Lab</a> &nbsp;•&nbsp;
-  <a href="#the-web-universe">Web Universe</a> &nbsp;•&nbsp;
-  <a href="#the-toolkit">Toolkit</a> &nbsp;•&nbsp;
-  <a href="#the-next-chapter">Next chapter</a>
-</p>
-
 ---
 
 ## The origin story

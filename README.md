@@ -28,9 +28,12 @@
 
 > A question, a problem, an idea — that's usually where my projects begin.
 
-<img align="right" src="./assets/explorer-student-avatar.jpg" width="242" alt="Illustrated student avatar — Vaishnavi's masked developer character studying with a laptop and notebook"/>
+<p align="center">
+  <img src="./assets/explorer-holographic-origin.svg" width="100%" alt="A floating student developer avatar in a 3D-inspired holographic workspace. Vaishnavi Kumavat — final-year B.Tech Computer Science and Design student, MET Bhujbal Knowledge City, Nashik (2023–2027). From web development and internships to exploring AI, machine learning, data science and Generative AI. Still learning. Still building. Always curious."/>
+</p>
 
-### Meet the curious developer
+<details>
+<summary><b>Beyond my code editor — read my full story and experience</b></summary>
 
 **📚 The student**
 
@@ -43,13 +46,6 @@ My story started with web development: turning ideas into applications, debuggin
 **🧪 The explorer**
 
 Now I'm taking that curiosity into **AI, machine learning, data science and Generative AI**. I'm learning how to move beyond simply building interfaces to creating applications that can make sense of data and help solve real problems.
-
-*Still learning. Still building. Always curious.*
-
-<br clear="all"/>
-
-<details>
-<summary><b>Beyond my code editor — a little more about my journey</b></summary>
 
 - Full-stack web development internship & team lead at **Acrylic Solution Pvt. Ltd.** (Mar–Oct 2025).
 - Web development internship at **Nestgen Solutions Pvt. Ltd.** (May–Jul 2026), working on hotel management and e-commerce projects.

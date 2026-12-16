@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="40" viewBox="0 0 460 40" role="img" aria-labelledby="title">
+<title id="title">Open BuddyUp live demo</title><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#47223A"/><stop offset="1" stop-color="#251C37"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="38" rx="11" fill="url(#g)" stroke="#F3A9C8" stroke-opacity=".65"/>
+<g transform="translate(143 10)" fill="none" stroke="#F3A9C8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="20" height="20" rx="6" fill="#F3A9C8" fill-opacity=".09"/><path d="M5 10h9m-4-4 4 4-4 4"/></g>
+<text x="175" y="25" font-size="13" font-weight="650" font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#F3A9C8" letter-spacing=".7">OPEN LIVE DEMO</text>
+<path d="M434 15h10v10m0-10-10 10" stroke="#F3A9C8" stroke-opacity=".85" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg>

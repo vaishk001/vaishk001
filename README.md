@@ -86,22 +86,21 @@ Now I'm taking that curiosity into **AI, machine learning, data science and Gene
 
 ## The Web Universe
 
-*Different problems, different ideas, different builds. Pick a project to explore its repository.*
+*Different problems, different ideas, different builds. Explore the code or try each project live.*
 
 <p align="center">
-  <a href="https://github.com/vaishk001/Nebula-Portal"><img src="./assets/explorer-nebula.svg" width="49%" alt="Nebula Portal — task and file management with role-based approval workflows"/></a>
-  <a href="https://github.com/vaishk001/BuddyUp"><img src="./assets/explorer-buddyup.svg" width="49%" alt="BuddyUp — real-time chat, media and calling"/></a>
+  <a href="https://github.com/vaishk001/Nebula-Portal"><img src="./assets/explorer-nebula.svg" width="49%" alt="Nebula Portal source repository"/></a>
+  <a href="https://github.com/vaishk001/BuddyUp"><img src="./assets/explorer-buddyup.svg" width="49%" alt="BuddyUp source repository"/></a>
+  <br/>
+  <a href="https://nebula-portal-two.vercel.app"><img src="./assets/explorer-demo-nebula.svg" width="49%" alt="Open Nebula Portal live demo"/></a>
+  <a href="https://buddy-up-psi.vercel.app"><img src="./assets/explorer-demo-buddyup.svg" width="49%" alt="Open BuddyUp live demo"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/vaishk001/FocusForge"><img src="./assets/explorer-focusforge.svg" width="49%" alt="FocusForge — Pomodoro sessions, habits and study roadmaps"/></a>
-  <a href="https://github.com/vaishk001/Slotly"><img src="./assets/explorer-slotly.svg" width="49%" alt="Slotly — real-time slot management and notifications"/></a>
-</p>
-
-<p align="center">
-  <a href="https://nebula-portal-two.vercel.app">Nebula live demo</a> &nbsp;·&nbsp;
-  <a href="https://buddy-up-psi.vercel.app">BuddyUp live demo</a> &nbsp;·&nbsp;
-  <a href="https://focusforge-ff.netlify.app/">FocusForge live demo</a> &nbsp;·&nbsp;
-  <a href="https://slotly-b721.web.app">Slotly live demo</a>
+  <a href="https://github.com/vaishk001/FocusForge"><img src="./assets/explorer-focusforge.svg" width="49%" alt="FocusForge source repository"/></a>
+  <a href="https://github.com/vaishk001/Slotly"><img src="./assets/explorer-slotly.svg" width="49%" alt="Slotly source repository"/></a>
+  <br/>
+  <a href="https://focusforge-ff.netlify.app/"><img src="./assets/explorer-demo-focusforge.svg" width="49%" alt="Open FocusForge live demo"/></a>
+  <a href="https://slotly-b721.web.app"><img src="./assets/explorer-demo-slotly.svg" width="49%" alt="Open Slotly live demo"/></a>
 </p>
 
 <details>

@@ -1,122 +1,167 @@
+<!-- The Curious Developer's Universe — Vaishnavi Kumavat -->
+
 <p align="center">
-  <img src="./assets/developer-journal.svg" alt="Vaishnavi Kumavat — Full-stack developer, exploring AI and ML" width="100%" />
+  <img src="./assets/explorer-hero.svg" width="100%" alt="Vaishnavi Kumavat — full-stack developer exploring AI and data"/>
 </p>
 
 <p align="center">
-  <a href="https://vaishnavikumavat.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-302440?style=flat-square&logo=vercel&logoColor=D8CFFA" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/vaishnavi-kumavat/"><img src="https://img.shields.io/badge/LINKEDIN-302440?style=flat-square&logo=linkedin&logoColor=D8CFFA" alt="LinkedIn" /></a>
-  <a href="https://github.com/vaishk001?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-302440?style=flat-square&logo=github&logoColor=5EEAD4" alt="Repositories" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1100&amp;color=C084FC&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=48&amp;lines=Turning+Ideas+Into+Applications;Exploring+Generative+AI;Building+Full-Stack+Experiences;Learning+Something+New+Every+Day" alt="Turning Ideas Into Applications — Exploring Generative AI"/>
 </p>
 
-## Hi, I'm Vaishnavi.
-
-I'm a Computer Science and Design undergraduate at MET Bhujbal Knowledge City, Nashik (B.Tech, 2023–2027). I enjoy turning everyday problems into usable software, from digital safety tools to collaborative web applications.
-
-My foundation is in full-stack web development. I'm now expanding into AI/ML, data science and Generative AI, learning how intelligent systems work beyond the user interface.
-
-**Open to:** Software Developer, Full-Stack Developer and entry-level AI application development opportunities.
-
-## The project lab
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/RealityCheck-AI">RealityCheck AI</a></h3>
-<p><strong>AI · Digital safety</strong></p>
-<p>A project inspired by a personal experience with suspicious recruitment activity. Analyzes URLs, messages, emails and files using rule-based signals, threat intelligence and Gemini/Ollama, then presents understandable risk reports.</p>
-<sub>React · Express · MongoDB · Gemini API</sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/Hate-Speech-Detection">KRIXION</a></h3>
-<p><strong>Machine learning · NLP</strong></p>
-<p>An experimental multilingual hate-speech moderation application with traditional ML baselines, transformer-based classification and OCR-assisted text extraction from images.</p>
-<sub>Python · NiceGUI · scikit-learn · PyTorch · Transformers</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/Nebula-Portal">Nebula Portal</a></h3>
-<p><strong>Full stack · Workflow systems</strong></p>
-<p>Task and file management with role-based access, manager approvals and review workflows.</p>
-<sub>TypeScript · React · Express · MongoDB</sub>
-<p><a href="https://nebula-portal-two.vercel.app">View demo</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/BuddyUp">BuddyUp</a></h3>
-<p><strong>Real-time collaboration</strong></p>
-<p>A messaging application exploring chat, contact management, media sharing and calling features.</p>
-<sub>React · Firebase · Cloudinary · WebRTC</sub>
-<p><a href="https://buddy-up-psi.vercel.app">View demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/FocusForge">FocusForge</a></h3>
-<p><strong>Productivity · Learning</strong></p>
-<p>A study dashboard with Pomodoro sessions, habit tracking, learning roadmaps and sprint progress.</p>
-<sub>React · Tailwind CSS · LocalStorage</sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vaishk001/Slotly">Slotly</a></h3>
-<p><strong>Real-time utilities</strong></p>
-<p>A shared slot-management web app with live claim/release updates, invitation codes and push notifications.</p>
-<sub>JavaScript · Firebase Realtime Database · Cloud Messaging</sub>
-</td>
-</tr>
-</table>
-
-**More experiments:** [ShopVerse — e-commerce prototype](https://github.com/vaishk001/shopVerse) · [JobFind — PHP job portal](https://github.com/vaishk001/Job_Find) · [Portfolio — personal website](https://github.com/vaishk001/Portfolio_vk)
-
-## Inside my toolkit
-
-| Area | Tools and technologies |
-| :--- | :--- |
-| Frontend | ![Frontend: React, TypeScript, JavaScript, HTML, CSS, Tailwind, Vite](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&theme=dark) |
-| Backend & data | ![Node.js, Express, MongoDB, MySQL, Firebase, PHP](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,php&theme=dark) |
-| AI & data project exposure | ![Python, scikit-learn, PyTorch](https://skillicons.dev/icons?i=python,sklearn,pytorch&theme=dark) <br/> NumPy · Pandas · NLP · Hugging Face Transformers · NiceGUI · Gemini API · Ollama |
-| Development & deployment | ![Git, GitHub, Postman, Vercel](https://skillicons.dev/icons?i=git,github,postman,vercel&theme=dark) <br/> Render · REST APIs · Framer Motion · CI/CD |
-
-## The learning journal
-
-> My goal is to understand the foundations, experiment through small projects and become a stronger engineer.
-
-| Learning track | Current focus |
-| :--- | :--- |
-| AI / Machine Learning | Learning through the Apna College AI/ML course |
-| Generative AI | Exploring LLMs, prompting and AI integration |
-| Data Science & Analytics | Python, NumPy, Pandas and data preprocessing |
-| CS fundamentals | Strengthening DSA, Java and problem-solving |
-
-## Beyond the code
-
-| Experience | Role and contributions |
-| :--- | :--- |
-| **Nestgen Solutions Pvt. Ltd.** · May–Jul 2026 | Web Development Intern — hotel management and e-commerce websites |
-| **Acrylic Solution Pvt. Ltd.** · Mar–Oct 2025 | Full-Stack Web Development Intern & Team Lead — responsive applications, debugging and team coordination |
-| **E-Cell MET** · Aug 2024–Apr 2026 | Events Team Member, then PR & Outreach Lead — communications, events and community engagement |
-
-### Milestones I'm proud of
-
-- **All India Rank 1 — NEC 2024, IIT Bombay:** Part of the E-Cell MET team.
-- **1st Runner-Up — WEC 2025, KIT Kolhapur:** Part of the E-Cell MET team.
-
-## Development activity
+<p align="center">
+  <a href="https://vaishnavikumavat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-31204F?style=for-the-badge&amp;logo=vercel&amp;logoColor=E6D5FF" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vaishnavi-kumavat/"><img src="https://img.shields.io/badge/LinkedIn-28567E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/vaishk001?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repos-28544E?style=for-the-badge&amp;logo=github&amp;logoColor=C2F9E9" alt="Explore repositories"/></a>
+</p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaishk001&bg_color=161320&color=d8cffa&line=9f91e6&point=5eead4&area=true&hide_border=true&custom_title=Project%20Activity" alt="GitHub contribution activity" width="100%" />
+  <a href="#the-origin-story">Origin story</a> &nbsp;•&nbsp;
+  <a href="#the-ai-lab">AI Lab</a> &nbsp;•&nbsp;
+  <a href="#the-web-universe">Web Universe</a> &nbsp;•&nbsp;
+  <a href="#the-toolkit">Toolkit</a> &nbsp;•&nbsp;
+  <a href="#the-next-chapter">Next chapter</a>
+</p>
+
+---
+
+## The origin story
+
+> A question, a problem, an idea — that's usually where my projects begin.
+
+Hi, I'm **Vaishnavi Kumavat**, a B.Tech Computer Science and Design student at MET Bhujbal Knowledge City, Nashik (2023–2027).
+
+I started with web development and discovered how much I enjoy turning an idea into something people can actually use. Along the way, working on internships and leading development tasks taught me that building software is just as much about understanding people as it is about writing code.
+
+Now I'm bringing that curiosity into **AI, machine learning, data science and Generative AI** — one experiment and one project at a time.
+
+<details>
+<summary><b>Beyond my code editor — a little more about my journey</b></summary>
+
+- Full-stack web development internship & team lead at **Acrylic Solution Pvt. Ltd.** (Mar–Oct 2025).
+- Web development internship at **Nestgen Solutions Pvt. Ltd.** (May–Jul 2026), working on hotel management and e-commerce projects.
+- Events Team Member and later PR & Outreach Lead at **E-Cell MET** (Aug 2024–Apr 2026).
+- I enjoy researching technologies, figuring out how things work and turning what I learn into practical applications.
+
+</details>
+
+## The AI Lab
+
+*Exploring how software can understand information and help people make sense of it.*
+
+<p align="center">
+  <a href="https://github.com/vaishk001/RealityCheck-AI"><img src="./assets/explorer-realitycheck.svg" width="49%" alt="Explore RealityCheck AI: explainable scam and phishing risk reports"/></a>
+  <a href="https://github.com/vaishk001/Hate-Speech-Detection"><img src="./assets/explorer-krixion.svg" width="49%" alt="Explore KRIXION: multilingual NLP and moderation insights"/></a>
+</p>
+
+**[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** — I wanted to make suspicious online content easier to understand. The result is a digital risk intelligence dashboard combining Gemini/Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
+
+**[KRIXION](https://github.com/vaishk001/Hate-Speech-Detection)** — a learning-focused experiment in multilingual hate-speech classification, using machine-learning baselines, transformer models, OCR and a NiceGUI interface. The aim is to assist human moderation, not replace it.
+
+<details>
+<summary>🔬 Open the lab notes</summary>
+
+- RealityCheck AI: React, Express, MongoDB, Gemini API, Ollama, VirusTotal and Google Safe Browsing.
+- KRIXION: Python, NiceGUI, scikit-learn, PyTorch, Hugging Face Transformers and EasyOCR.
+- These projects helped me explore integrating AI into applications, preprocessing data, model inference and interpreting results.
+
+</details>
+
+## The Web Universe
+
+*Different problems, different ideas, different builds. Pick a project to explore its repository.*
+
+<p align="center">
+  <a href="https://github.com/vaishk001/Nebula-Portal"><img src="./assets/explorer-nebula.svg" width="49%" alt="Nebula Portal — task and file management with role-based approval workflows"/></a>
+  <a href="https://github.com/vaishk001/BuddyUp"><img src="./assets/explorer-buddyup.svg" width="49%" alt="BuddyUp — real-time chat, media and calling"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/vaishk001/FocusForge"><img src="./assets/explorer-focusforge.svg" width="49%" alt="FocusForge — Pomodoro sessions, habits and study roadmaps"/></a>
+  <a href="https://github.com/vaishk001/Slotly"><img src="./assets/explorer-slotly.svg" width="49%" alt="Slotly — real-time slot management and notifications"/></a>
+</p>
+
+<p align="center">
+  <a href="https://nebula-portal-two.vercel.app">Nebula live demo</a> &nbsp;·&nbsp;
+  <a href="https://buddy-up-psi.vercel.app">BuddyUp live demo</a>
 </p>
 
 <details>
-<summary>GitHub statistics</summary>
+<summary>🧩 More projects and experiments</summary>
+
+- **[ShopVerse](https://github.com/vaishk001/shopVerse)** — React e-commerce prototype with product filters, cart, wishlist, demo checkout and admin views.
+- **[JobFind](https://github.com/vaishk001/Job_Find)** — a PHP and MySQL job portal with candidate applications and administration.
+- **[Portfolio](https://github.com/vaishk001/Portfolio_vk)** — my developer website built with React, TypeScript, Framer Motion and Supabase.
+
+</details>
+
+## The Toolkit
+
+**What I build with**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite"/>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,php&amp;theme=dark" alt="Node.js, Express, MongoDB, MySQL, Firebase and PHP"/>
+</p>
+
+**What I've experimented with in AI and data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&amp;theme=dark" alt="Python, scikit-learn and PyTorch"/>
+  <img src="https://img.shields.io/badge/NumPy-153C55?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-39295C?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Gemini_API-3266A2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"/>
+</p>
+
+**Tools I use along the way**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&amp;theme=dark" alt="Git, GitHub, Postman, VS Code and Vercel"/>
+</p>
+<sub>Also using Render, Framer Motion, REST APIs and CI/CD workflows.</sub>
+
+## The Next Chapter
+
+```text
+vaishnavi@learning:~$ now
+
+  AI/ML          →  Apna College course
+  Generative AI  →  Exploring LLMs and AI applications
+  Data science   →  Python, NumPy, Pandas & analytics
+  Fundamentals   →  Java, DSA & problem-solving
+
+  status         →  Learning, experimenting, improving.
+```
+
+I'm also working with a teammate on **SkillVerse AI**, my final-year project focused on student learning and placement preparation.
+
+## Milestones along the way
+
+- 🏆 **NEC 2024 — All India Rank 1, IIT Bombay** · E-Cell MET team achievement.
+- 🥈 **WEC 2025 — 1st Runner-Up, KIT Kolhapur** · E-Cell MET team achievement.
+
+## My GitHub orbit
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vaishk001&show_icons=true&hide_border=true&bg_color=161320&title_color=c4b5fd&text_color=e9e0f8&icon_color=5eead4" alt="GitHub statistics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishk001&layout=compact&hide_border=true&bg_color=161320&title_color=c4b5fd&text_color=e9e0f8" alt="Languages across public repositories" width="49%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaishk001&amp;bg_color=171322&amp;color=d9c9ff&amp;line=c084fc&amp;point=6ee7d4&amp;area=true&amp;hide_border=true&amp;custom_title=The%20Building%20Journey" width="100%" alt="GitHub contribution activity"/>
+</p>
+
+<details>
+<summary>📊 Open my GitHub statistics</summary>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishk001&amp;show_icons=true&amp;hide_border=true&amp;bg_color=171322&amp;title_color=c084fc&amp;text_color=e9e0f8&amp;icon_color=6ee7d4" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishk001&amp;layout=compact&amp;hide_border=true&amp;bg_color=171322&amp;title_color=c084fc&amp;text_color=e9e0f8" alt="Top languages in public repositories"/>
 </p>
 </details>
 
 ---
 
 <p align="center">
-  <strong>Let's build something meaningful.</strong><br/>
-  <a href="https://vaishnavikumavat.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/vaishnavi-kumavat/">LinkedIn</a> · <a href="https://github.com/vaishk001?tab=repositories">Explore repositories</a>
+  <b>Still curious? Let's build something meaningful together.</b>
+</p>
+<p align="center">
+  Open to entry-level software development, full-stack and AI application opportunities.
+</p>
+<p align="center">
+  <a href="https://vaishnavikumavat.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/vaishnavi-kumavat/">LinkedIn</a> · <a href="https://github.com/vaishk001?tab=repositories">Repositories</a>
 </p>

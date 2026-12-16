@@ -74,7 +74,7 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 <summary>🔬 Open the lab notes</summary>
 
 - RealityCheck AI: React, Express, MongoDB, Gemini API, Ollama, VirusTotal and Google Safe Browsing.
-- KRIXION: Python, NiceGUI, scikit-learn, PyTorch, Hugging Face Transformers and EasyOCR.
+- Hate Speech Detection: Python, NiceGUI, scikit-learn, PyTorch, Hugging Face Transformers and EasyOCR.
 - These projects helped me explore integrating AI into applications, preprocessing data, model inference and interpreting results.
 
 </details>

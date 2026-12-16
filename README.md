@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://vaishnavikumavat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-31204F?style=for-the-badge&amp;logo=vercel&amp;logoColor=E6D5FF" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/vaishnavi-kumavat/"><img src="https://img.shields.io/badge/LinkedIn-28567E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/vaishk001?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repos-28544E?style=for-the-badge&amp;logo=github&amp;logoColor=C2F9E9" alt="Explore repositories"/></a>
+  <a href="https://vaishnavikumavat.vercel.app"><img src="./assets/explorer-nav-portfolio.svg" width="225" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vaishnavi-kumavat/"><img src="./assets/explorer-nav-linkedin.svg" width="225" alt="LinkedIn"/></a>
+  <a href="https://github.com/vaishk001?tab=repositories"><img src="./assets/explorer-nav-repositories.svg" width="225" alt="Explore repos"/></a>
 </p>
 
 <p align="center">

@@ -50,7 +50,7 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 
 <p align="center">
   <a href="https://github.com/vaishk001/RealityCheck-AI"><img src="./assets/explorer-realitycheck.svg" width="49%" alt="Explore RealityCheck AI: explainable scam and phishing risk reports"/></a>
-  <a href="https://github.com/vaishk001/Hate-Speech-Detection"><img src="./assets/explorer-krixion.svg" width="49%" alt="Explore KRIXION: multilingual NLP and moderation insights"/></a>
+  <a href="https://github.com/vaishk001/Hate-Speech-Detection"><img src="./assets/explorer-hatespeechdetection.svg" width="49%" alt="Explore Hate Speech Detection: multilingual NLP and moderation insights"/></a>
 </p>
 
 **[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** — I wanted to make suspicious online content easier to understand. The result is a digital risk intelligence dashboard combining Gemini/Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.

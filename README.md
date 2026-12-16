@@ -58,7 +58,7 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
   </a>
 </p>
 
-**[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** — A digital risk intelligence dashboard combining Gemini, Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
+**[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** · [Live demo](https://realitycheck-ai-vj8n.onrender.com/app) — A digital risk intelligence dashboard combining Gemini, Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
 
 **[Hate Speech Detection](https://github.com/vaishk001/Hate-Speech-Detection)** — A learning-focused experiment in multilingual hate speech classification using machine learning, transformer models, OCR and a NiceGUI interface.
 

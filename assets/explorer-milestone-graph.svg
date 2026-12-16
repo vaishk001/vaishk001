@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="173" viewBox="0 0 900 173" role="img" aria-labelledby="title">
+<title id="title">Milestones: NEC 2024, All India Rank 1 at IIT Bombay, and WEC 2025, first runner-up at KIT Kolhapur, both E-Cell MET team achievements.</title>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#171A2B"/><stop offset="1" stop-color="#191625"/></linearGradient><linearGradient id="branch" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#F2CD8D"/><stop offset="1" stop-color="#C2AFEC"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="171" rx="13" fill="url(#bg)" stroke="#BCA4F2" stroke-opacity=".25"/>
+<path d="M39 42v90" stroke="url(#branch)" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M39 46h31M39 121h31" stroke="url(#branch)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<circle cx="39" cy="46" r="9" fill="#3C3040" stroke="#F2CB84" stroke-width="2.5"/><circle cx="39" cy="121" r="9" fill="#342B46" stroke="#C5B6EF" stroke-width="2.5"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="84" y="35" fill="#F4CD93" font-size="13" font-weight="650">2024 / NEC · IIT BOMBAY</text>
+<text x="84" y="59" fill="#FDF5FF" font-size="21" font-weight="700">All India Rank 1</text>
+<text x="84" y="78" fill="#BEAFCB" font-size="13">E-Cell MET team achievement</text>
+<text x="84" y="110" fill="#CDBEFF" font-size="13" font-weight="650">2025 / WEC · KIT KOLHAPUR</text>
+<text x="84" y="134" fill="#FDF5FF" font-size="21" font-weight="700">1st Runner-Up</text>
+<text x="84" y="153" fill="#BEAFCB" font-size="13">E-Cell MET team achievement</text>
+</g>
+<path d="M82 88h782" stroke="#A69CC4" stroke-opacity=".13" stroke-dasharray="4 6"/>
+<g transform="translate(767 17)" stroke="#F4CD93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#F4CD93" fill-opacity=".1"><path d="M19 2h26v19a13 13 0 0 1-26 0zM19 7H8v9a12 12 0 0 0 12 12M45 7h11v9a12 12 0 0 1-12 12M32 34v15M21 51h22"/></g>
+<g transform="translate(768 100)" stroke="#CDBEFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#CDBEFF" fill-opacity=".10"><path d="M16 0h10l8 22-10 5zM48 0H38L30 22l10 5z"/><circle cx="32" cy="39" r="15"/><path d="m32 31 2.5 5 5.5.8-4 4 1 5.5-5-2.5-5 2.5 1-5.5-4-4 5.5-.8z"/></g>
+</svg>

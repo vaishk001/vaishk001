@@ -142,23 +142,15 @@ Now I'm taking that curiosity into **AI, machine learning, data science and Gene
 
 ## The Next Chapter
 
-```text
-vaishnavi@learning:~$ now
-
-  AI/ML          →  Apna College course
-  Generative AI  →  Exploring LLMs and AI applications
-  Data science   →  Python, NumPy, Pandas & analytics
-  Fundamentals   →  Java, DSA & problem-solving
-
-  status         →  Learning, experimenting, improving.
-```
-
-I'm also working with a teammate on **SkillVerse AI**, my final-year project focused on student learning and placement preparation.
+<p align="center">
+  <img src="./assets/explorer-learning-terminal.svg" width="100%" alt="Learning terminal: AI/ML at Apna College; exploring GenAI and LLM applications; learning Python, NumPy, Pandas and data science; practicing Java and DSA. Currently building SkillVerse AI with a teammate for student learning and placement preparation."/>
+</p>
 
 ## Milestones along the way
 
-- 🏆 **NEC 2024 — All India Rank 1, IIT Bombay** · E-Cell MET team achievement.
-- 🥈 **WEC 2025 — 1st Runner-Up, KIT Kolhapur** · E-Cell MET team achievement.
+<p align="center">
+  <img src="./assets/explorer-milestone-graph.svg" width="100%" alt="NEC 2024 — All India Rank 1 at IIT Bombay; WEC 2025 — 1st Runner-Up at KIT Kolhapur. Both were E-Cell MET team achievements."/>
+</p>
 
 ## My GitHub orbit
 

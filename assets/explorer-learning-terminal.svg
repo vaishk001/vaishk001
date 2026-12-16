@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" role="img" aria-labelledby="title desc">
+<title id="title">The next chapter: Vaishnavi's learning terminal</title><desc id="desc">Learning AI and machine learning through Apna College; exploring large language models and generative AI applications; learning Python, NumPy, Pandas and data analytics; practicing Java, data structures and algorithms. Currently building SkillVerse AI, a final-year team project for student learning and placement preparation.</desc>
+<defs><linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#1D172C"/><stop offset="1" stop-color="#101D26"/></linearGradient><linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#BA8AF0"/><stop offset="1" stop-color="#73DCC8"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="898" height="352" rx="15"/></clipPath></defs>
+<rect x="1" y="1" width="898" height="352" rx="15" fill="url(#body)" stroke="url(#border)" stroke-opacity=".55"/>
+<g clip-path="url(#clip)"><rect x="1" y="1" width="898" height="38" fill="#221E32"/><path d="M1 39h898" stroke="#B8ADC9" stroke-opacity=".16"/></g>
+<g transform="translate(23 19)"><circle r="5" fill="#F4A4B9"/><circle cx="17" r="5" fill="#F3CB8D"/><circle cx="34" r="5" fill="#8CDCC1"/></g>
+<text x="450" y="24" text-anchor="middle" fill="#BEB3D3" font-family="monospace" font-size="13">vaishnavi / learning.log</text>
+<circle cx="786" cy="19" r="4" fill="#7DE2D0"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="798" y="23" fill="#A9E9DC" font-family="monospace" font-size="11">LEARNING MODE</text>
+<g font-family="Fira Code,Consolas,monospace" font-size="17">
+<text x="29" y="68" fill="#D4ADFF" font-weight="600">vaishnavi@learning:~$</text><text x="252" y="68" fill="#F6F1FF">./next-chapter.sh</text>
+<g><circle cx="35" cy="99" r="3.6" fill="#D1A6FF"/><text x="49" y="104" font-weight="650" fill="#D1A6FF">AI / ML</text><text x="250" y="104" fill="#E9E2F3">Apna College course</text><rect x="748" y="84" width="126" height="24" rx="7" fill="#D1A6FF" fill-opacity=".10" stroke="#D1A6FF" stroke-opacity=".28"/><text x="811" y="100" text-anchor="middle" fill="#D1A6FF" font-size="12" font-weight="600" letter-spacing=".6">LEARNING</text></g>
+<g><circle cx="35" cy="133" r="3.6" fill="#A8CBFF"/><text x="49" y="138" font-weight="650" fill="#A8CBFF">Generative AI</text><text x="250" y="138" fill="#E9E2F3">LLMs &amp; AI applications</text><rect x="748" y="118" width="126" height="24" rx="7" fill="#A8CBFF" fill-opacity=".10" stroke="#A8CBFF" stroke-opacity=".28"/><text x="811" y="134" text-anchor="middle" fill="#A8CBFF" font-size="12" font-weight="600" letter-spacing=".6">EXPLORING</text></g>
+<g><circle cx="35" cy="167" r="3.6" fill="#7DE2D0"/><text x="49" y="172" font-weight="650" fill="#7DE2D0">Data science</text><text x="250" y="172" fill="#E9E2F3">Python, NumPy &amp; Pandas</text><rect x="748" y="152" width="126" height="24" rx="7" fill="#7DE2D0" fill-opacity=".10" stroke="#7DE2D0" stroke-opacity=".28"/><text x="811" y="168" text-anchor="middle" fill="#7DE2D0" font-size="12" font-weight="600" letter-spacing=".6">LEARNING</text></g>
+<g><circle cx="35" cy="201" r="3.6" fill="#F4CC91"/><text x="49" y="206" font-weight="650" fill="#F4CC91">Fundamentals</text><text x="250" y="206" fill="#E9E2F3">Java, DSA &amp; problem-solving</text><rect x="748" y="186" width="126" height="24" rx="7" fill="#F4CC91" fill-opacity=".10" stroke="#F4CC91" stroke-opacity=".28"/><text x="811" y="202" text-anchor="middle" fill="#F4CC91" font-size="12" font-weight="600" letter-spacing=".6">PRACTICING</text></g>
+<path d="M27 227h846" stroke="#A8A0BD" stroke-opacity=".19" stroke-dasharray="4 5"/>
+<text x="29" y="254" fill="#8BEAD5" font-size="14" font-weight="600">CURRENTLY BUILDING</text>
+<text x="29" y="284" fill="#FAF6FF" font-size="25" font-weight="700">SkillVerse AI</text>
+<text x="230" y="282" fill="#C5B5E9" font-size="15">↳ Final-year team project</text>
+<text x="29" y="309" fill="#D6E3E3" font-size="15">Student learning, practice &amp; placement preparation</text>
+<text x="29" y="336" fill="#AF9ACF" font-size="14">// no final version, just better iterations</text>
+<rect x="393" y="324" width="8" height="14" rx="2" fill="#83E5D2"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.15s" repeatCount="indefinite"/></rect>
+</g></svg>

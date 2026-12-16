@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="428" viewBox="0 0 1000 428" role="img" aria-labelledby="title desc">
+<title id="title">Vaishnavi's development toolkit — stack blueprint</title>
+<desc id="desc">Interface: React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite and Framer Motion. Backend: Node.js, Express, PHP and REST APIs. Data and services: MongoDB, MySQL and Firebase. AI and data experiments: Python, NumPy, Pandas, scikit-learn, PyTorch, Transformers, Gemini API and EasyOCR. Developer workflow: VS Code, Git, GitHub, Postman, Vercel, Netlify, Render, Firebase Hosting and CI/CD workflows.</desc>
+<defs>
+ <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#111827"/><stop offset=".55" stop-color="#111E2C"/><stop offset="1" stop-color="#172331"/></linearGradient>
+ <linearGradient id="trace" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#91C7FF"/><stop offset=".47" stop-color="#C7A7FF"/><stop offset="1" stop-color="#83DFC9"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#91B2C8" stroke-opacity=".075" stroke-width="1"/></pattern>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="998" height="426" rx="13" fill="url(#bg)" stroke="#94BDD5" stroke-opacity=".42"/>
+<rect x="1" y="1" width="998" height="426" rx="13" fill="url(#grid)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+ <text x="34" y="31" font-family="monospace" font-size="13" font-weight="600" fill="#9CCBDE" letter-spacing="1.3">APPLICATION STACK</text>
+ <path d="M195 27h771" stroke="#91B2C8" stroke-opacity=".18"/>
+ <!-- Interface -->
+ <g fill="none" stroke="#91C7FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(35 48)">
+   <rect x="1" y="1" width="39" height="33" rx="5" fill="#91C7FF" fill-opacity=".09"/>
+   <path d="M1 10h39M7 6h1m4 0h1m4 0h1M15 17l-5 5 5 5m11-10 5 5-5 5m-4-10-3 10"/>
+ </g>
+ <text x="88" y="72" fill="#91C7FF" font-size="20" font-weight="750">Interface</text>
+ <text x="35" y="112" fill="#F1F4FC" font-size="16.5">React · TypeScript · JavaScript</text>
+ <text x="35" y="137" fill="#DAE6F2" font-size="16">HTML · CSS · Tailwind CSS</text>
+ <text x="35" y="162" fill="#DAE6F2" font-size="16">Vite · Framer Motion</text>
+ <!-- Backend -->
+ <g fill="none" stroke="#C8ACFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(367 48)">
+   <rect x="1" y="1" width="39" height="14" rx="4" fill="#C8ACFF" fill-opacity=".09"/>
+   <rect x="1" y="20" width="39" height="14" rx="4" fill="#C8ACFF" fill-opacity=".09"/>
+   <path d="M7 8h1m4 0h1m9 0h11M7 27h1m4 0h1m9 0h11"/>
+ </g>
+ <text x="420" y="72" fill="#C8ACFF" font-size="20" font-weight="750">Backend</text>
+ <text x="367" y="112" fill="#F1F4FC" font-size="16.5">Node.js · Express · PHP</text>
+ <text x="367" y="137" fill="#DAE6F2" font-size="16">REST APIs</text>
+ <!-- data -->
+ <g fill="none" stroke="#83DFC9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(696 48)">
+  <ellipse cx="20.5" cy="7" rx="18.5" ry="6" fill="#83DFC9" fill-opacity=".13"/>
+  <path d="M2 7v21c0 3.5 8.3 6.3 18.5 6.3S39 31.5 39 28V7M2 17.5c0 3.5 8.3 6.3 18.5 6.3S39 21 39 17.5"/>
+ </g>
+ <text x="749" y="72" fill="#83DFC9" font-size="20" font-weight="750">Data &amp; services</text>
+ <text x="696" y="112" fill="#F1F4FC" font-size="16.5">MongoDB · MySQL · Firebase</text>
+ <text x="696" y="137" fill="#DAE6F2" font-size="16">Storage &amp; application data</text>
+ <!-- signal traces connect practical layers -->
+ <g fill="none" stroke="url(#trace)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M240 65h95l13 13h7m-6-4 6 4-6 4"/>
+  <path d="M550 65h110l13 13h10m-6-4 6 4-6 4"/>
+  <path d="M935 144h27v45l-10 10H807v44"/>
+ </g>
+ <g fill="#B9E6FF" filter="url(#glow)">
+  <circle r="3"><animateMotion dur="3.5s" repeatCount="indefinite" path="M240 65h95l13 13h7"/></circle>
+  <circle r="3" fill="#B7EFCF"><animateMotion dur="4s" repeatCount="indefinite" path="M550 65h110l13 13h10"/></circle>
+ </g>
+ <path d="M34 188h752" stroke="#91B2C8" stroke-opacity=".23" stroke-dasharray="4 6"/>
+ <!-- AI / data experiments -->
+ <text x="34" y="216" fill="#D1AAFF" font-family="monospace" font-size="13" font-weight="600" letter-spacing="1.1">AI &amp; DATA EXPERIMENTS</text>
+ <g transform="translate(42 235)" fill="none" stroke="#D1AAFF" stroke-width="1.5" stroke-linejoin="round">
+  <path d="M8 5 37 0 64 13 37 28 8 47 37 54 64 40M8 5l29 23L8 47M37 0l-2 28 2 26M64 13 37 54m27-14L37 28M8 5 64 40" opacity=".62"/>
+  <g fill="#1F263E"><circle cx="8" cy="5" r="5"/><circle cx="37" cy="0" r="5"/><circle cx="64" cy="13" r="5"/><circle cx="37" cy="28" r="6" fill="#D1AAFF" fill-opacity=".4"/><circle cx="8" cy="47" r="5"/><circle cx="37" cy="54" r="5"/><circle cx="64" cy="40" r="5"/></g>
+ </g>
+ <text x="136" y="246" font-size="17" font-weight="650" fill="#F2EDF9">Python · NumPy · Pandas · scikit-learn</text>
+ <text x="136" y="274" font-size="16" fill="#DDCBF5">PyTorch · Transformers · Gemini API · EasyOCR</text>
+ <g transform="translate(806 260)" stroke="#A8E8D6" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="m0-24 40-18 40 18-40 18zM0-24v34l40 18 40-18v-34M40-6v34" fill="#8EE4D1" fill-opacity=".045"/>
+  <path d="m0 10 40-18 40 18M40-42v34" stroke-opacity=".35"/>
+  <circle cx="40" cy="-6" r="3.3" fill="#A8E8D6"><animate attributeName="opacity" values=".35;1;.35" dur="3.8s" repeatCount="indefinite"/></circle>
+ </g>
+ <path d="M34 306h932" stroke="#91B2C8" stroke-opacity=".25"/>
+ <!-- developer workflow, connected rail -->
+ <text x="34" y="332" fill="#9CCBDE" font-family="monospace" font-size="13" font-weight="600" letter-spacing="1.2">DEVELOPER WORKFLOW</text>
+ <path d="M38 352h922" stroke="url(#trace)" stroke-width="1.4" stroke-opacity=".6" stroke-linecap="round"/>
+ <g fill="#101B2A" stroke-width="2"><circle cx="40" cy="352" r="5" stroke="#91C7FF"/><circle cx="368" cy="352" r="5" stroke="#C8ACFF"/><circle cx="696" cy="352" r="5" stroke="#83DFC9"/></g>
+ <text x="35" y="374" fill="#91C7FF" font-size="13" font-weight="650">EDIT &amp; VERSION</text>
+ <text x="35" y="398" fill="#F1F4FC" font-size="16.5">VS Code · Git · GitHub</text>
+ <text x="367" y="374" fill="#C8ACFF" font-size="13" font-weight="650">TEST &amp; AUTOMATE</text>
+ <text x="367" y="398" fill="#F1F4FC" font-size="16.5">Postman · CI/CD workflows</text>
+ <text x="696" y="374" fill="#83DFC9" font-size="13" font-weight="650">DEPLOY</text>
+ <text x="696" y="398" fill="#F1F4FC" font-size="16.5">Vercel · Netlify · Render</text>
+ <text x="696" y="416" fill="#C4DFDC" font-size="13.5">Firebase Hosting</text>
+</g>
+</svg>

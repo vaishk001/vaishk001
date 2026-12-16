@@ -103,30 +103,9 @@ Now I'm taking that curiosity into **AI, machine learning, data science and Gene
 
 ## The Toolkit
 
-**What I build with**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite"/>
+<p align="center">
+  <img src="./assets/explorer-toolkit-blueprint.svg" width="100%" alt="Developer stack blueprint: Interface — React, TypeScript, JavaScript, HTML, CSS, Tailwind, Vite, Framer Motion; backend — Node.js, Express, PHP, REST APIs; data — MongoDB, MySQL, Firebase; AI and data experiments — Python, NumPy, Pandas, scikit-learn, PyTorch, Transformers, Gemini API, EasyOCR; developer workflow — VS Code, Git, GitHub, Postman, CI/CD, Vercel, Netlify, Render, Firebase Hosting."/>
 </p>
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,php&amp;theme=dark" alt="Node.js, Express, MongoDB, MySQL, Firebase and PHP"/>
-</p>
-
-**What I've experimented with in AI and data**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&amp;theme=dark" alt="Python, scikit-learn and PyTorch"/>
-  <img src="https://img.shields.io/badge/NumPy-153C55?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-39295C?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Gemini_API-3266A2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"/>
-</p>
-
-**Tools I use along the way**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&amp;theme=dark" alt="Git, GitHub, Postman, VS Code and Vercel"/>
-</p>
-<sub>Also using Render, Framer Motion, REST APIs and CI/CD workflows.</sub>
 
 ## The Next Chapter
 

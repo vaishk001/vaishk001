@@ -55,7 +55,7 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 
 **[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** — I wanted to make suspicious online content easier to understand. The result is a digital risk intelligence dashboard combining Gemini/Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
 
-**[KRIXION](https://github.com/vaishk001/Hate-Speech-Detection)** — a learning-focused experiment in multilingual hate-speech classification, using machine-learning baselines, transformer models, OCR and a NiceGUI interface. The aim is to assist human moderation, not replace it.
+**[Hate Speech Detection](https://github.com/vaishk001/Hate-Speech-Detection)** — a learning-focused experiment in multilingual hate-speech classification, using machine-learning baselines, transformer models, OCR and a NiceGUI interface. The aim is to assist human moderation, not replace it.
 
 <details>
 <summary>🔬 Open the lab notes</summary>

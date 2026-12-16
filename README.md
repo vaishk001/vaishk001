@@ -176,11 +176,10 @@ I'm also working with a teammate on **SkillVerse AI**, my final-year project foc
 ---
 
 <p align="center">
-  <b>Still curious? Let's build something meaningful together.</b>
+  <img src="./assets/explorer-closing.svg" width="100%" alt="Still curious? Let's build something meaningful together. Open to entry-level software development, full-stack and AI application opportunities."/>
 </p>
 <p align="center">
-  Open to entry-level software development, full-stack and AI application opportunities.
-</p>
-<p align="center">
-  <a href="https://vaishnavikumavat.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/vaishnavi-kumavat/">LinkedIn</a> · <a href="https://github.com/vaishk001?tab=repositories">Repositories</a>
+  <a href="https://vaishnavikumavat.vercel.app"><img src="./assets/explorer-nav-portfolio.svg" width="225" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vaishnavi-kumavat/"><img src="./assets/explorer-nav-linkedin.svg" width="225" alt="LinkedIn"/></a>
+  <a href="https://github.com/vaishk001?tab=repositories"><img src="./assets/explorer-nav-repositories.svg" width="225" alt="Explore repositories"/></a>
 </p>

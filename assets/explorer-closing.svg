@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="154" viewBox="0 0 920 154" role="img" aria-labelledby="title">
+<title id="title">Let's build something meaningful together — open to entry-level software development, full-stack and AI application opportunities.</title>
+<defs>
+ <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#291D42"/><stop offset=".5" stop-color="#151B32"/><stop offset="1" stop-color="#133330"/></linearGradient>
+ <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#C084FC"/><stop offset="1" stop-color="#78E4CF"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#D6C8FC" fill-opacity=".1"/></pattern>
+</defs>
+<rect x="1" y="1" width="918" height="152" rx="17" fill="url(#bg)" stroke="url(#line)" stroke-opacity=".55"/>
+<rect x="1" y="1" width="918" height="152" rx="17" fill="url(#dots)"/>
+<g fill="none" stroke="#C6A1EF" stroke-opacity=".24">
+ <ellipse cx="36" cy="125" rx="120" ry="60" transform="rotate(-34 36 125)"/>
+ <ellipse cx="30" cy="133" rx="153" ry="78" transform="rotate(-34 30 133)"/>
+</g>
+<g fill="none" stroke="#78E4CF" stroke-opacity=".24">
+ <ellipse cx="884" cy="30" rx="120" ry="53" transform="rotate(-34 884 30)"/>
+ <ellipse cx="888" cy="24" rx="153" ry="78" transform="rotate(-34 888 24)"/>
+</g>
+<g transform="translate(35 30)" stroke="#D8B4FE" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M0 8 8 0l8 8-8 8z"/><path d="M24 32h12m-6-6v12" opacity=".65"/></g>
+<g transform="translate(854 104)" stroke="#80E4CC" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M0 8 8 0l8 8-8 8z"/><path d="M-20-14h12m-6-6v12" opacity=".65"/></g>
+<text x="460" y="40" text-anchor="middle" fill="#D8B4FE" font-family="monospace" font-size="14" letter-spacing="1.4">STILL CURIOUS?</text>
+<text x="460" y="82" text-anchor="middle" fill="#FAF6FF" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">Let's build something meaningful together.</text>
+<text x="460" y="112" text-anchor="middle" fill="#C5EDE4" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16">Open to entry-level software development, full-stack &amp; AI application opportunities.</text>
+<path d="M365 135h190" stroke="url(#line)" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>

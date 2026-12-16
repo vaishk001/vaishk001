@@ -87,7 +87,8 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 <p align="center">
   <a href="https://nebula-portal-two.vercel.app">Nebula live demo</a> &nbsp;·&nbsp;
   <a href="https://buddy-up-psi.vercel.app">BuddyUp live demo</a> &nbsp;·&nbsp;
-  <a href="https://focusforge-ff.netlify.app/">FocusForge live demo</a>
+  <a href="https://focusforge-ff.netlify.app/">FocusForge live demo</a> &nbsp;·&nbsp;
+  <a href="https://slotly-b721.web.app">Slotly live demo</a>
 </p>
 
 <details>

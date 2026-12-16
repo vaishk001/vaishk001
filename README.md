@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1100&amp;color=C084FC&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=48&amp;lines=Turning+Ideas+Into+Applications;Exploring+Generative+AI;Building+Full-Stack+Experiences;Learning+Something+New+Every+Day" alt="Turning Ideas Into Applications — Exploring Generative AI"/>
+  <img src="./assets/explorer-typing.svg" alt="Turning Ideas Into Applications — Exploring Generative AI"/>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ I'm also working with a teammate on **SkillVerse AI**, my final-year project foc
 ## My GitHub orbit
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaishk001&amp;bg_color=171322&amp;color=d9c9ff&amp;line=c084fc&amp;point=6ee7d4&amp;area=true&amp;hide_border=true&amp;custom_title=The%20Building%20Journey" width="100%" alt="GitHub contribution activity"/>
+  <a href="https://github.com/vaishk001#js-contribution-activity-description"><img src="https://img.shields.io/badge/View_My_Live_Contribution_Calendar-393056?style=for-the-badge&amp;logo=github&amp;logoColor=D9C9FF" alt="View live GitHub contribution calendar"/></a>
 </p>
 
 <details>

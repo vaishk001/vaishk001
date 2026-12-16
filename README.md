@@ -63,17 +63,18 @@ Now I'm taking that curiosity into **AI, machine learning, data science and Gene
 *Exploring how software can understand information and help people make sense of it.*
 
 <p align="center">
-  <a href="https://github.com/vaishk001/RealityCheck-AI">
-    <img src="./assets/explorer-realitycheck.svg" width="49%" alt="RealityCheck AI"/>
-  </a>
-  <a href="https://github.com/vaishk001/Hate-Speech-Detection">
-    <img src="./assets/explorer-hatespeechdetection.svg" width="49%" alt="Hate Speech Detection"/>
-  </a>
+  <a href="https://github.com/vaishk001/RealityCheck-AI"><img src="./assets/explorer-realitycheck.svg" width="49%" alt="RealityCheck AI source repository"/></a>
+  <a href="https://github.com/vaishk001/Hate-Speech-Detection"><img src="./assets/explorer-hatespeechdetection.svg" width="49%" alt="Hate Speech Detection source repository"/></a>
+  <br/>
+  <a href="https://realitycheck-ai-vj8n.onrender.com/app"><img src="./assets/explorer-demo-realitycheck.svg" width="49%" alt="Open RealityCheck AI live demo"/></a>
+  <a href="https://hate-speech-detector-nfjf.onrender.com"><img src="./assets/explorer-demo-hatespeechdetection.svg" width="49%" alt="Open Hate Speech Detection live demo"/></a>
 </p>
 
-**[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** · [Live demo](https://realitycheck-ai-vj8n.onrender.com/app) — A digital risk intelligence dashboard combining Gemini, Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
+<sub>Both demos run on Render and may take a moment to start after inactivity.</sub>
 
-**[Hate Speech Detection](https://github.com/vaishk001/Hate-Speech-Detection)** · [Live demo](https://hate-speech-detector-nfjf.onrender.com) — A learning-focused experiment in multilingual hate speech classification using machine learning, transformer models, OCR and a NiceGUI interface.
+**RealityCheck AI** — A digital risk intelligence dashboard combining Gemini, Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
+
+**Hate Speech Detection** — A learning-focused experiment in multilingual hate speech classification using machine learning, transformer models, OCR and a NiceGUI interface.
 
 <details>
 <summary>🔬 Open the lab notes</summary>

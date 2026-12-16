@@ -60,7 +60,7 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 
 **[RealityCheck AI](https://github.com/vaishk001/RealityCheck-AI)** · [Live demo](https://realitycheck-ai-vj8n.onrender.com/app) — A digital risk intelligence dashboard combining Gemini, Ollama, rule-based checks, threat intelligence and explainable risk reports for links, messages, emails and files.
 
-**[Hate Speech Detection](https://github.com/vaishk001/Hate-Speech-Detection)** — A learning-focused experiment in multilingual hate speech classification using machine learning, transformer models, OCR and a NiceGUI interface.
+**[Hate Speech Detection](https://github.com/vaishk001/Hate-Speech-Detection)** · [Live demo](https://hate-speech-detector-nfjf.onrender.com) — A learning-focused experiment in multilingual hate speech classification using machine learning, transformer models, OCR and a NiceGUI interface.
 
 <details>
 <summary>🔬 Open the lab notes</summary>
@@ -68,14 +68,6 @@ Now I'm bringing that curiosity into **AI, machine learning, data science and Ge
 - **RealityCheck AI:** React, Express, MongoDB, Gemini API, Ollama, VirusTotal and Google Safe Browsing.
 - **Hate Speech Detection:** Python, NiceGUI, NumPy, Pandas, Scikit-learn, PyTorch, Hugging Face Transformers and EasyOCR.
 - These projects helped me explore AI integration, data preprocessing, model inference and interpreting results.
-
-</details>
-
-<summary>🔬 Open the lab notes</summary>
-
-- RealityCheck AI: React, Express, MongoDB, Gemini API, Ollama, VirusTotal and Google Safe Browsing.
-- Hate Speech Detection: Python, NiceGUI, scikit-learn, PyTorch, Hugging Face Transformers and EasyOCR.
-- These projects helped me explore integrating AI into applications, preprocessing data, model inference and interpreting results.
 
 </details>
 
